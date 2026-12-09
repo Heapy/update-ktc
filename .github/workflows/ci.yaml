@@ -27,12 +27,12 @@ jobs:
       - run: npm test
       - uses: Heapy/setup-ktc@e0a603c477110083db0b44f302deb188d4991ea0 # v1.1.0
         with:
-          version: 0.13.0
+          version: 0.14.1
       - uses: ./
         id: upgrade
         with:
           working-directory: test/fixtures/jvm
-          version: 0.13.0
+          version: 0.14.1
           create-pull-request: 'false'
       - name: Verify upgrade and commit fixture locally
         env:
@@ -47,7 +47,7 @@ jobs:
         id: repeat
         with:
           working-directory: test/fixtures/jvm
-          version: 0.13.0
+          version: 0.14.1
           create-pull-request: 'false'
       - name: Verify idempotency
         env:
