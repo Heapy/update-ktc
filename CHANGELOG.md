@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Test upgrading Kotlin Toolchain 0.14.1 to 0.15.0 and repeating the update on current wrappers.
+
 ## 1.0.1
 
 - Update peter-evans/create-pull-request to 8.1.3 for wrapper upgrade pull requests.

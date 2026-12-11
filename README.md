@@ -60,7 +60,7 @@ Setup and caching are optional but recommended. Project credentials needed for
 private dependencies can be supplied using normal workflow environment settings.
 The `token` input is not passed to the project's build/check subprocesses.
 
-Development: `npm test` and `npm run check`. CI exercises a real 0.12.2 → 0.14.1
+Development: `npm test` and `npm run check`. CI exercises a real 0.14.1 → 0.15.0
 upgrade and a second no-op invocation on all three operating systems.
 
 ## Related actions
